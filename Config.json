@@ -15,7 +15,7 @@
   "theme": "neon",
   "colors": {},
 
-  "tokensReward": 10,
+  "tokensReward": 100,
   "questionsForReward": 1,
   "proEnabled": true,
   "proPrice": 50,
