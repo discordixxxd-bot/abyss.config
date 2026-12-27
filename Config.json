@@ -1,5 +1,5 @@
 {
-  "maintenance": true,
+  "maintenance": False,
   "maintenanceText": "Технические работы. Скоро вернёмся!",
   "news": "Новый тариф WollyX!",
   "tariffs": [
