@@ -1,10 +1,28 @@
 {
   "maintenance": false,
   "maintenanceText": "Технические работы. Скоро вернёмся!",
-  "news": "СТАНЬ ПЕРВЫМ ПОЛЬЗОВАТЕЛЕМ PRO!",
-  "latestVersion": 18,
-  "minVersion": 18,
+  "news": "",
+
+  "latestVersion": 20,
+  "minVersion": 20,
   "updateText": "Эта версия устарела. Скачайте новую!",
+  "updateUrl": "https://max.ru/join/UbfBKCNusKoB3NZPljq4L7OWTUHgKtH_yE4tqRevgLM",
+
+  "title": "AbyssAI",
+  "greeting": "Самый быстрый лучший и абсолютно бесплатный ИИ Abyss!",
+  "extraPrompt": "",
+
+  "theme": "neon",
+  "colors": {},
+
+  "tokensReward": 10,
+  "questionsForReward": 1,
+  "proEnabled": true,
+  "proPrice": 50,
+  "prices": { "Etude": 5, "Sonata": 20, "Mosaic": 35 },
+  "hidden": [],
+  "photo": true,
+
   "tariffs": [
     {
       "name": "WollyX",
