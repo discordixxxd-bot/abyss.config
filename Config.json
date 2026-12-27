@@ -3,7 +3,7 @@
   "maintenanceText": "Технические работы. Скоро вернёмся!",
   "news": "Просим обновить версию в нашем MAX!",
   "latestVersion": 17,
-  "minVersion": 0,
+  "minVersion": 7,
   "updateText": "Эта версия устарела. Скачайте новую!",
   "tariffs": [
     {
