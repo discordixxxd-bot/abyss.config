@@ -1,9 +1,9 @@
 {
   "maintenance": false,
   "maintenanceText": "Технические работы. Скоро вернёмся!",
-  "news": "Просим обновить версию в нашем MAX!",
-  "latestVersion": 17,
-  "minVersion": 7,
+  "news": "СТАНЬ ПЕРВЫМ ПОЛЬЗОВАТЕЛЕМ PRO!",
+  "latestVersion": 18,
+  "minVersion": 18,
   "updateText": "Эта версия устарела. Скачайте новую!",
   "tariffs": [
     {
