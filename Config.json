@@ -1,7 +1,10 @@
 {
   "maintenance": false,
   "maintenanceText": "Технические работы. Скоро вернёмся!",
-  "news": "Новый тариф WollyX!",
+  "news": "Скачайте новую версию: https://max.ru/join/UbfBKCNusKoB3NZPljq4L7OWTUHgKtH_yE4tqRevgLM",
+  "latestVersion": 16,
+  "minVersion": 0,
+  "updateText": "Эта версия устарела. Скачайте новую!",
   "tariffs": [
     {
       "name": "WollyX",
