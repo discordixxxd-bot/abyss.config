@@ -1,5 +1,16 @@
 {
-  "maintenance": false,
+  "maintenance": true,
   "maintenanceText": "Технические работы. Скоро вернёмся!",
-  "news": ""
+  "news": "Новый тариф Opera!",
+  "tariffs": [
+    {
+      "name": "WollyX"
+               
+      "price": 5,
+      "description": "Пишет текст для песен!",
+      "prompt": "Пиши текст для песен с хорошей рифмой и по теме."
+      
+    
+    }
+  ]
 }
